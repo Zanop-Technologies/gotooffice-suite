@@ -14,7 +14,7 @@ cd gotooffice-suite
 
 2. Make the .sft file:
 ```bash
-make sft # OR: bash/fallback.sh
+make sft # OR: bash/setup.sh
 ```
 
 3. Test it in Zanop OS.
